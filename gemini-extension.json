@@ -1,0 +1,10 @@
+{
+  "name": "autoprintfarm",
+  "version": "2.1.0",
+  "mcpServers": {
+    "autoprintfarm": {
+      "httpUrl": "https://api.autoprintfarm.com/mcp"
+    }
+  },
+  "contextFileName": "AGENTS.md"
+}

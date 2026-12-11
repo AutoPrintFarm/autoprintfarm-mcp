@@ -1,0 +1,14 @@
+{
+  "name": "autoprintfarm",
+  "owner": {
+    "name": "AutoPrintFarm",
+    "email": "nate@autoprintfarm.com"
+  },
+  "plugins": [
+    {
+      "name": "autoprintfarm",
+      "source": "./",
+      "description": "Run a 3D print farm from Cursor: Bambu Lab, Prusa and Klipper printers, the print queue, stock, Etsy and Shopify orders, and the team worklist."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autoprintfarm": {
+      "type": "http",
+      "url": "https://api.autoprintfarm.com/mcp"
+    }
+  }
+}

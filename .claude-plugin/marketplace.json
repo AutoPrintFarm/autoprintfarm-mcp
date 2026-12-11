@@ -1,0 +1,11 @@
+{
+  "name": "autoprintfarm",
+  "owner": { "name": "AutoPrintFarm", "url": "https://autoprintfarm.com" },
+  "plugins": [
+    {
+      "name": "autoprintfarm",
+      "source": "./",
+      "description": "AutoPrintFarm MCP server and the run-print-farm skill."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "autoprintfarm",
+  "version": "2.1.0",
+  "description": "Run a 3D print farm from Claude: Bambu Lab, Prusa and Klipper printers, the print queue, stock, Etsy and Shopify orders, and the team worklist.",
+  "author": {
+    "name": "AutoPrintFarm",
+    "url": "https://autoprintfarm.com"
+  },
+  "homepage": "https://docs.autoprintfarm.com/connect-ai",
+  "repository": "https://github.com/AutoPrintFarm/autoprintfarm-mcp",
+  "keywords": [
+    "3d-printing",
+    "print-farm",
+    "bambu-lab",
+    "prusa",
+    "klipper",
+    "etsy",
+    "shopify",
+    "mcp"
+  ],
+  "license": "MIT"
+}
