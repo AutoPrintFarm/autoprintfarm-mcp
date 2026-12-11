@@ -1,11 +1,15 @@
 {
   "name": "autoprintfarm",
-  "owner": { "name": "AutoPrintFarm", "url": "https://autoprintfarm.com" },
+  "owner": {
+    "name": "AutoPrintFarm",
+    "url": "https://autoprintfarm.com"
+  },
   "plugins": [
     {
       "name": "autoprintfarm",
       "source": "./",
       "description": "AutoPrintFarm MCP server and the run-print-farm skill."
     }
-  ]
+  ],
+  "description": "Run a 3D print farm from Claude with AutoPrintFarm."
 }
